@@ -1,0 +1,11 @@
+venv/
+node_modules/
+.next/
+out/
+pretrained_models/
+truevoice.db
+*.db
+*.sqlite
+*.dll
+*.lib
+*.pyd
